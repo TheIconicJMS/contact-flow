@@ -1,0 +1,14 @@
+{
+  "name": "@contact-flow/renew-gmail-watch",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npx functions-framework --target=renewGmailWatch --source=dist"
+  },
+  "dependencies": {
+    "@contact-flow/shared": "*",
+    "@google-cloud/functions-framework": "^3.4.0"
+  }
+}

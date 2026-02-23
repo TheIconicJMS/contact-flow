@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+*.js.map
+*.d.ts.map
+.gcloud/
+credentials/
+*.credentials.json
+service-account-key.json
+token.json

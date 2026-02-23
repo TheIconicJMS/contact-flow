@@ -1,0 +1,18 @@
+Hi there,
+
+Here's the contact info for the person I mentioned:
+
+BEGIN:VCARD
+VERSION:4.0
+FN:Michael Torres
+N:Torres;Michael;;;
+EMAIL:mtorres@innovate.co
+TEL:+1-555-777-8888
+ORG:Innovate Co
+TITLE:Head of Partnerships
+END:VCARD
+
+Let me know if you need anything else!
+
+Cheers,
+Dave

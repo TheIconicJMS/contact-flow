@@ -1,0 +1,9 @@
+.git
+.gitignore
+node_modules
+test
+.env
+.env.local
+*.test.ts
+vitest.config.ts
+setup

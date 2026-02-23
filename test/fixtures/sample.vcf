@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:John Smith
+N:Smith;John;;;
+EMAIL:john.smith@example.com
+TEL:+1-555-123-4567
+ORG:Acme Corporation
+TITLE:VP of Engineering
+END:VCARD

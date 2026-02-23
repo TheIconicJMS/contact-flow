@@ -1,0 +1,18 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Alice Johnson
+N:Johnson;Alice;;;
+EMAIL:alice@startup.io
+TEL:+1-555-111-2222
+ORG:StartupIO
+TITLE:CEO
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+FN:Bob Williams
+N:Williams;Bob;;;
+EMAIL:bob@startup.io
+TEL:+1-555-333-4444
+ORG:StartupIO
+TITLE:CTO
+END:VCARD
